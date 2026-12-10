@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-210858-315E-NegamiJonesTemperleyLiebJordanObstruction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge 3$, every level $\\ell\\ge 4$, and every Jones–Temperley–Lieb endpoint sector $V$ of dimension at least two, consider the seed and the ambient Long–Moody operator $S_1$ defined below. Prove that the sum of local fixed spaces is trivial,\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0,$$\nand that $S_1$ has a Jordan chain of length two at $b=-\\alpha_\\ell^{-3}$. That is, prove there exists $w\\in V^{\\oplus n}$ with\n$$(S_1-bI)^2w=0,\\qquad (S_1-bI)w\\ne 0.$$",
+          "title": "Negami’s Jordan obstruction for Jones–Temperley–Lieb endpoint sectors",
+          "value": "An exact Jordan chain shows that the ambient braid operator is non-semisimple in each endpoint sector of dimension at least two. The uniform formulation also determines the seed fixed spaces and covers every parameter pair tested in the source."
+        },
+        "zh": {
+          "statement": "对任意 $n\\ge 3$、任意层级 $\\ell\\ge 4$ 以及任意维数至少为二的 Jones–Temperley–Lieb 端点扇区 $V$，取下文定义的种子及环境 Long–Moody 算子 $S_1$。证明各局部不动子空间的直和为零，\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0,$$\n并证明 $S_1$ 在特征值 $b=-\\alpha_\\ell^{-3}$ 处有一条长度为二的 Jordan 链。也就是说，证明存在 $w\\in V^{\\oplus n}$ 满足\n$$(S_1-bI)^2w=0,\\qquad (S_1-bI)w\\ne 0.$$",
+          "title": "Negami 的 Jones–Temperley–Lieb 端点扇区 Jordan 障碍",
+          "value": "一条精确的 Jordan 链可证明环境辫群算子在每个维数至少为二的端点扇区中都不是半单的。统一命题同时确定种子的不动子空间，并涵盖原文测试的所有参数对。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haru Negami"
+        ],
+        "locator": "Problem 6.8, final sentence, p. 29, with Remark 6.7(b), pp. 28–29, and Eq. (2), p. 3",
+        "path": "README.md",
+        "prior_credit": "Haru Negami posed the exact obstruction in Problem 6.8 and reported the numerical tests in Remark 6.7(b). The paper cites Aharonov, Jones and Landau, Jones, and Wenzl for the path-model representations. Trureturing issue #13581 records the uniform formulation, and the fixed Trureturing proof establishes it.",
+        "revision": "6e1b3a6f120365ad827f06af09c0b8ef8c6a4240",
+        "sha256": "facd885487e0d8883ab472da845e9fe0c7a4938cda6187da915448797ee20ebc"
+      },
+      "state": "preparing",
+      "target_digest": "caabc95d549a4e8871583766366d7dff8314ea1af705b3ef6e31ec9ef2d7ee5f"
+    }
+  }
 }
