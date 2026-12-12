@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Levels four and sixteen are both included at rank three, and only levels five and seven are included at rank four. Empty and one-path sectors fail the dimension hypothesis.",
+      "clause": "tested-pairs-and-dimension",
+      "conclusion": "The remaining implication is a sectorwise claim, so a witness may depend on both parameters and the terminal vertex.",
+      "definitions": "The cardinality counts legal paths with the selected endpoint and gives the dimension of the complex coordinate space on that path basis.",
+      "dependencies": "The rank and level lists occur in Remark Six point Seven, part b. Table Two refers back to that list and fixes the ambient setting.",
+      "hypotheses": "The pair condition supplies the arithmetic witness for the first vertex, and the basis must contain at least two paths.",
+      "nonvacuity": "The paths beginning one, two, one, two and one, two, three, two can both end at one after four steps or at two after five steps.",
+      "quantifiers": "The outer quantifier covers each rank, level and terminal vertex, with the displayed disjunction selecting exactly eight rank-three pairs and two rank-four pairs.",
+      "scope_and_credit": "Negami asked for the obstruction for the sectors of the remark. The broader rank and level theorem belongs to the later Trureturing development.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There are rank plus one edges and rank plus two vertices. The final vertex is included in the path constraints.",
+      "clause": "endpoint-path-basis",
+      "conclusion": "The resulting finite collection indexes the orthonormal coordinate basis for the complex endpoint sector.",
+      "definitions": "The graph has level minus one vertices. Lean uses zero-based labels, adds one in the sine weight and represents a path as a tuple with fixed first and last entries.",
+      "dependencies": "Remark Six point Seven, part b, supplies the length, starting vertex and endpoint decomposition. The frozen legal path definition supplies explicit coordinates.",
+      "hypotheses": "Paths start at the left endpoint, finish at the selected terminal vertex and take unit steps in the graph.",
+      "nonvacuity": "The three smallest graph vertices are available at every tested level, so legal paths can return to the left endpoint or continue to the second vertex.",
+      "quantifiers": "For a given terminal vertex, the path constraint checks every successive pair of vertices in the full tuple.",
+      "scope_and_credit": "Negami uses the standard path model and credits its literature. The one-based weights in the manuscript describe the same path model used by the fixed formal development.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All selected levels are at least four. Consequently the cosine loop value and the sine weight of every graph vertex are positive.",
+      "clause": "temperley-lieb-entries",
+      "conclusion": "The normalized projection divides by the loop value times the flank weight, and the generator multiplies by that loop value, leaving the manuscript denominator.",
+      "definitions": "Lean changes only the interior vertex at index one greater than the generator index, tests equal flanking vertices and takes the square root of the product of the two interior weights.",
+      "dependencies": "The paper names the standard path model and states the loop value. The fixed Blueprint definition of the generator provides the explicit path entry.",
+      "hypotheses": "The matrix entry is zero if either the agreement away from the interior position or the equal-flank test fails.",
+      "nonvacuity": "The allowed path beginning one, two, one has equal flanks at the first move and gives a positive diagonal entry.",
+      "quantifiers": "Each generator index below the rank specifies a matrix whose row and column range over two paths in the same endpoint sector.",
+      "scope_and_credit": "The coordinate expression spells out the standard model in the papers cited by Negami and instantiated by the Trureturing development.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial square defines the free image in slot one, and the final recurrence uses the braid generator with index one less than the rank.",
+      "clause": "braid-phase-and-seed",
+      "conclusion": "The next free image is the preceding one conjugated by the current braid matrix. Lean stores the free index one lower than the corresponding paper index.",
+      "definitions": "The braid operator is the phase times identity plus its inverse times the path generator. The first free image is the square of the braid matrix with index zero.",
+      "dependencies": "Remark Six point Seven, part b, fixes the phase. Definitions One point Three and One point Seven give the input images and the embedding.",
+      "hypotheses": "The restriction uses the phase of the remark with no scalar twist and uses the input group embedding spelled out in the paper.",
+      "nonvacuity": "Both tested ranks have the first braid generator and the first two free images used to assemble the ambient operator.",
+      "quantifiers": "The phase is fixed for each level, the braid indices start at one and the recurrence defines all free-group images through the rank.",
+      "scope_and_credit": "The manuscript uses Negami’s labeling and normalization for this restriction of the standard Jones–Temperley–Lieb representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The paper labels slots from one while Lean numbers them from zero. At rank three the later diagonal range has precisely one slot.",
+      "clause": "ambient-operator",
+      "conclusion": "All later slots receive the braid image on their own component, with no off-diagonal couplings beyond the first two slots.",
+      "definitions": "The row-zero column-one block is the first braid image times the first free image. The next row uses the braid image times identity and identity minus the second free image.",
+      "dependencies": "The block description is Equation Two at the first braid generator, with the component expansion on the following page.",
+      "hypotheses": "The ranks are three or four, so the first two input slots and the stated range of later slots exist.",
+      "nonvacuity": "In a sector with at least two paths the matrix indexes at least six complex coordinates at every tested rank.",
+      "quantifiers": "For each complex vector with one component in each ambient slot, the first two output components mix the first two inputs.",
+      "scope_and_credit": "This is the ambient Long–Moody action used in the remark and Table Two. The quotient by the convolution-dependent subspace is a separate construction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every index in the free-generator range is checked, including the final slot. The zero vector always satisfies the fixed-vector equation.",
+      "clause": "trivial-local-fixed-spaces",
+      "conclusion": "Any nonzero local fixed vector would violate the displayed premise, independently of the possible Jordan chains of the ambient operator.",
+      "definitions": "A vector is in a local kernel exactly when the corresponding free-group matrix fixes it. The direct sum is zero exactly when each of these kernels is zero.",
+      "dependencies": "Definition One point Five gives the direct sum. The remark describes its numerical kernel screen and the fixed formal result supplies the exact triviality statement.",
+      "hypotheses": "The free-group fixed-space condition is a premise of the target, in the position indicated by the paper’s restriction on which ambient matrices are tested.",
+      "nonvacuity": "In the tested nonempty sectors the fixed upstream result proves this premise, so the conditional statement applies to actual sectors.",
+      "quantifiers": "The local fixed-space hypothesis quantifies over every free-generator slot and every complex vector in its endpoint sector.",
+      "scope_and_credit": "The screen comes from Negami. The proof that all the local fixed spaces are trivial is part of the stronger result credited to Trureturing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero witness or an ordinary eigenvector alone fails the nonzero first-image condition. No upper bound on the largest Jordan block is asserted.",
+      "clause": "jordan-chain",
+      "conclusion": "The first shifted image is a nonzero eigenvector and its shifted image is zero, giving a chain of length two and an exact failure of diagonalizability.",
+      "definitions": "The shifted operator subtracts the complex scalar times the matrix identity. Its square is represented by two successive matrix-vector actions on the same vector.",
+      "dependencies": "Problem Six point Eight asks for an exact obstruction. The braid generators are conjugate, and the first generator is represented by the first instance of Equation Two.",
+      "hypotheses": "The conclusion follows the pair, dimension and trivial local fixed-space premises for the stated ambient operator.",
+      "nonvacuity": "The cited formal result provides the witness at the negative inverse cube of the phase in every qualifying tested sector.",
+      "quantifiers": "A complex eigenvalue and a vector in the ambient space are existentially quantified within each qualifying endpoint sector.",
+      "scope_and_credit": "Negami’s request is the positive existence of the obstruction. Trureturing identified a specific eigenvalue and proved existence on the wider domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "302e6e732e55b9a13045cddd662f331486657f3b226fdd435c3cb7efbbd52112",
+  "repository": "lean4human/L4H-20261210-210858-315E-NegamiJonesTemperleyLiebJordanObstruction",
+  "reviewer_operation": "site-review-1mjFCWz3YPbs09T7oTWT6aDR2_r9R0wjI9jIfx8xq9w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The numerical remark and Table Two identify the ten pairs, the sector dimension cutoff and the local kernel screen. The path-model normalization and group embedding give the actual seed. Equation Two gives the ambient matrix, and the closing sentence of Problem Six point Eight asks for its exact Jordan obstruction. The frozen target accounts for each of these elements. It makes the fixed-space screen a hypothesis and the eigenvalue existential. The fixed Trureturing theorem proves both triviality and the chain on a larger domain.",
+  "source_digest": "79cec1b5a3d868123117c5dbc4c277058506e717f46a8029e153b3b8b9fa69c4",
+  "target_id": "proposition"
+}

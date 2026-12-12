@@ -24,6 +24,30 @@
           "value": "精确的 Jordan 链表明，原题所考察的端点扇区上的第一个环境辫群算子存在非半单性。"
         }
       },
+      "review": {
+        "boundary_cases": "The lowest level is four, the smallest retained dimension is two, and the first and last graph vertices are treated by the same legal-path definition.",
+        "correspondence": {
+          "conclusion": "Each qualifying sector has some complex eigenvalue and an ambient vector killed by the square of the shifted operator whose first shifted image is nonzero.",
+          "correspondence": "Adding one to a Lean vertex label recovers the paper label. The finite path cardinality gives the sector dimension, and the ambient coordinates are indexed by slots and paths.",
+          "definitions": "The path graph, endpoint sector, sine weights, braid phase, restricted seed and first ambient block are written out in finite coordinates with the paper’s normalization.",
+          "hypotheses": "The ten pairs are exactly those listed in the remark. The target takes every sector of dimension at least two and assumes the exact vanishing of the direct sum of its local fixed spaces.",
+          "reviewer": "site-review-1mjFCWz3YPbs09T7oTWT6aDR2_r9R0wjI9jIfx8xq9w",
+          "scope": "The target covers the Jordan sentence of Problem Six point Eight for the ten tested pairs. The uniform theorem and explicit eigenvalue are credited to the fixed Trureturing development.",
+          "source_statement": "The closing sentence of Negami’s Problem Six point Eight asks for an exact Jordan obstruction for the Jones–Temperley–Lieb endpoint-sector seeds in Remark Six point Seven, part b."
+        },
+        "dependencies": "The source uses the standard weighted path model, braid restriction and ambient Long–Moody block. The frozen target defines these over Mathlib. The cited fixed result specializes to the tested domain.",
+        "domains": "Levels and ranks are natural numbers restricted by the test list, endpoints are graph vertices, generators are complex matrices and Jordan witnesses are complex slot vectors.",
+        "evidence": {
+          "audit_sha256": "ae561c4fcb0a0f3404d18e51775513d3e99f50a1d2a5e571d23c31836b7ec584",
+          "owner_pull_request": 1,
+          "proposal_sha256": "302e6e732e55b9a13045cddd662f331486657f3b226fdd435c3cb7efbbd52112"
+        },
+        "nonvacuity": "The paths through the second vertex and back or through the third vertex and back already give a two-path sector in each tested pair. The upstream result guarantees triviality of the local fixed spaces there.",
+        "preparer": "site-publication-3fde87d08f25cb19e743de128cb22762d84d62ec",
+        "reviewer": "site-review-1mjFCWz3YPbs09T7oTWT6aDR2_r9R0wjI9jIfx8xq9w",
+        "source_sha256": "79cec1b5a3d868123117c5dbc4c277058506e717f46a8029e153b3b8b9fa69c4",
+        "target_digest": "2dd78a28b05716f647f63f293f787d195ca87d68f3b6068ac1041adbdae82458"
+      },
       "source": {
         "authors": [
           "Haru Negami"
@@ -34,7 +58,7 @@
         "revision": "3fde87d08f25cb19e743de128cb22762d84d62ec",
         "sha256": "79cec1b5a3d868123117c5dbc4c277058506e717f46a8029e153b3b8b9fa69c4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2dd78a28b05716f647f63f293f787d195ca87d68f3b6068ac1041adbdae82458"
     }
   }
