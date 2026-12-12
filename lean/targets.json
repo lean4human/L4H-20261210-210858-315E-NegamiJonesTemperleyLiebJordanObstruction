@@ -14,28 +14,28 @@
       "kind": "open-question",
       "reading": {
         "en": {
-          "statement": "For every $n\\ge 3$, every level $\\ell\\ge 4$, and every Jones–Temperley–Lieb endpoint sector $V$ of dimension at least two, consider the seed and the ambient Long–Moody operator $S_1$ defined below. Prove that the sum of local fixed spaces is trivial,\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0,$$\nand that $S_1$ has a Jordan chain of length two at $b=-\\alpha_\\ell^{-3}$. That is, prove there exists $w\\in V^{\\oplus n}$ with\n$$(S_1-bI)^2w=0,\\qquad (S_1-bI)w\\ne 0.$$",
-          "title": "Negami’s Jordan obstruction for Jones–Temperley–Lieb endpoint sectors",
-          "value": "An exact Jordan chain shows that the ambient braid operator is non-semisimple in each endpoint sector of dimension at least two. The uniform formulation also determines the seed fixed spaces and covers every parameter pair tested in the source."
+          "statement": "For each of the ten tested rank and level pairs ($n=3$ with $\\ell\\in\\{4,5,6,7,8,10,12,16\\}$, or $n=4$ with $\\ell\\in\\{5,7\\}$), consider every Jones–Temperley–Lieb endpoint sector $V$ of dimension at least two. Take the seed and the ambient Long–Moody operator $S_1$ defined below. Assume that the direct sum of local fixed spaces vanishes,\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0.$$\nProve that $S_1$ has a Jordan chain of length two. In other words, prove that there exist $z\\in\\mathbb{C}$ and $w\\in V^{\\oplus n}$ such that\n$$(S_1-zI)^2w=0,\\qquad (S_1-zI)w\\ne 0.$$",
+          "title": "Negami’s Jones–Temperley–Lieb Jordan obstruction for the ten tested parameter pairs",
+          "value": "An exact Jordan chain establishes non-semisimplicity of the first ambient braid operator in the endpoint sectors covered by the question."
         },
         "zh": {
-          "statement": "对任意 $n\\ge 3$、任意层级 $\\ell\\ge 4$ 以及任意维数至少为二的 Jones–Temperley–Lieb 端点扇区 $V$，取下文定义的种子及环境 Long–Moody 算子 $S_1$。证明各局部不动子空间的直和为零，\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0,$$\n并证明 $S_1$ 在特征值 $b=-\\alpha_\\ell^{-3}$ 处有一条长度为二的 Jordan 链。也就是说，证明存在 $w\\in V^{\\oplus n}$ 满足\n$$(S_1-bI)^2w=0,\\qquad (S_1-bI)w\\ne 0.$$",
-          "title": "Negami 的 Jones–Temperley–Lieb 端点扇区 Jordan 障碍",
-          "value": "一条精确的 Jordan 链可证明环境辫群算子在每个维数至少为二的端点扇区中都不是半单的。统一命题同时确定种子的不动子空间，并涵盖原文测试的所有参数对。"
+          "statement": "对十组测试秩与层级中的每一组（$n=3$ 且 $\\ell\\in\\{4,5,6,7,8,10,12,16\\}$，或 $n=4$ 且 $\\ell\\in\\{5,7\\}$），考虑每个维数至少为二的 Jones–Temperley–Lieb 端点扇区 $V$。取下文定义的种子及环境 Long–Moody 算子 $S_1$。假设各局部不动子空间的直和为零，\n$$K=\\bigoplus_{j=1}^n\\ker(g_j-I)=0.$$\n证明 $S_1$ 有一条长度为二的 Jordan 链。也就是说，证明存在 $z\\in\\mathbb{C}$ 及 $w\\in V^{\\oplus n}$，使得\n$$(S_1-zI)^2w=0,\\qquad (S_1-zI)w\\ne 0.$$",
+          "title": "Negami 的 Jones–Temperley–Lieb Jordan 障碍（十组测试参数）",
+          "value": "精确的 Jordan 链表明，原题所考察的端点扇区上的第一个环境辫群算子存在非半单性。"
         }
       },
       "source": {
         "authors": [
           "Haru Negami"
         ],
-        "locator": "Problem 6.8, final sentence, p. 29, with Remark 6.7(b), pp. 28–29, and Eq. (2), p. 3",
+        "locator": "Closing sentence of Problem Six point Eight on page twenty-nine, with Remark Six point Seven, part b, on pages twenty-eight and twenty-nine, the Jones–Temperley–Lieb row of Table Two on page ten, and Equation Two on page three",
         "path": "README.md",
-        "prior_credit": "Haru Negami posed the exact obstruction in Problem 6.8 and reported the numerical tests in Remark 6.7(b). The paper cites Aharonov, Jones and Landau, Jones, and Wenzl for the path-model representations. Trureturing issue #13581 records the uniform formulation, and the fixed Trureturing proof establishes it.",
-        "revision": "6e1b3a6f120365ad827f06af09c0b8ef8c6a4240",
-        "sha256": "facd885487e0d8883ab472da845e9fe0c7a4938cda6187da915448797ee20ebc"
+        "prior_credit": "Haru Negami posed the Jordan obstruction for the endpoint-sector seeds discussed in the source and reported computational observations for ten rank and level pairs. The paper cites Aharonov, Jones and Landau, Jones, and Wenzl for the path-model representations. The Trureturing dossier records the team’s uniform formulation. The concluding theorem of the fixed Lean development proves that all local fixed spaces are trivial, identifies the eigenvalue and gives a Jordan chain throughout the enlarged range. Specialization yields the obstruction in all ten tested cases.",
+        "revision": "3fde87d08f25cb19e743de128cb22762d84d62ec",
+        "sha256": "79cec1b5a3d868123117c5dbc4c277058506e717f46a8029e153b3b8b9fa69c4"
       },
       "state": "preparing",
-      "target_digest": "caabc95d549a4e8871583766366d7dff8314ea1af705b3ef6e31ec9ef2d7ee5f"
+      "target_digest": "2dd78a28b05716f647f63f293f787d195ca87d68f3b6068ac1041adbdae82458"
     }
   }
 }
