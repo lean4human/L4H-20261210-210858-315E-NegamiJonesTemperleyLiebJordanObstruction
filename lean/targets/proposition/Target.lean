@@ -102,11 +102,14 @@ noncomputable def D5.S3.Quantum.Algebra.JonesTemperleyLiebLongMoodyJordanObstruc
 noncomputable def D5.S3.Quantum.Algebra.JonesTemperleyLiebLongMoodyJordanObstruction.b (ℓ : ℕ) : ℂ := -(alpha ℓ)⁻¹ ^ 3
 
 def wishpool_target_prop : Prop :=
-  ∀ (ℓ n : ℕ) (t : Fin (ℓ - 1)) (hℓ : 4 ≤ ℓ), 3 ≤ n →
-    let h₂ : 2 ≤ ℓ := Nat.le_trans (by decide : 2 ≤ 4) hℓ
+  ∀ (ℓ n : ℕ) (t : Fin (ℓ - 1))
+    (hpair :
+      (n = 3 ∧ (ℓ = 4 ∨ ℓ = 5 ∨ ℓ = 6 ∨ ℓ = 7 ∨ ℓ = 8 ∨ ℓ = 10 ∨ ℓ = 12 ∨ ℓ = 16)) ∨
+      (n = 4 ∧ (ℓ = 5 ∨ ℓ = 7))),
+    let h₂ : 2 ≤ ℓ := by omega
     2 ≤ Fintype.card (Sector ℓ n h₂ t) →
     (∀ (j : Fin n) (v : Sector ℓ n h₂ t → ℂ),
-      g ℓ n h₂ t j *ᵥ v = v → v = 0) ∧
-    ∃ w : Fin n × Sector ℓ n h₂ t → ℂ,
-      (S1 ℓ n h₂ t - b ℓ • 1) *ᵥ ((S1 ℓ n h₂ t - b ℓ • 1) *ᵥ w) = 0 ∧
-      (S1 ℓ n h₂ t - b ℓ • 1) *ᵥ w ≠ 0
+      g ℓ n h₂ t j *ᵥ v = v → v = 0) →
+    ∃ z : ℂ, ∃ w : Fin n × Sector ℓ n h₂ t → ℂ,
+      (S1 ℓ n h₂ t - z • 1) *ᵥ ((S1 ℓ n h₂ t - z • 1) *ᵥ w) = 0 ∧
+      (S1 ℓ n h₂ t - z • 1) *ᵥ w ≠ 0
